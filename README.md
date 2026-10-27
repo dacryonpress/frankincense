@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="logo.png">
-    <img alt="Thornwood Press" src="logo.png" width="120">
+    <img alt="Dacryon Press" src="logo.png" width="120">
   </picture>
 </p>
 
@@ -16,4 +16,4 @@ All corrections that make it into a future printing will be acknowledged by name
 
 ---
 
-Thornwood Press · ISBN 979-8-9964353-0-2
+Dacryon Press · ISBN 979-8-9964353-0-2
