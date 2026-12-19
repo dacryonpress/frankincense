@@ -8,12 +8,19 @@
 
 # Frankincense: A History of the World's Noblest Smoke
 
-Fred Frers
+Fred Frers · Dacryon Press
 
-This repository is for readers of the book. If you find an error of fact, a missing source, a species misidentification, or anything else that should be corrected in future printings, please [open an issue](../../issues).
+This page is for readers of the book. If you find a mistake (an error of fact, a missing source, a plant under the wrong name, anything that should be put right in a later printing), tell us in either of two ways:
 
-All corrections that make it into a future printing will be acknowledged by name unless you prefer otherwise.
+- **Write** to dacryonpress@googlegroups.com
+- **[Open an issue](https://github.com/dacryonpress/frankincense/issues/new)** here, if you have a GitHub account
+
+Corrections that go into a later printing are acknowledged by name, unless you would rather they were not.
+
+## Corrections so far
+
+None yet.
 
 ---
 
-Dacryon Press · ISBN 979-8-9964353-0-2
+Dacryon Press · [dacryonpress.com](https://dacryonpress.com) · ISBN 979-8-9964353-0-2
