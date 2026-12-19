@@ -10,12 +10,7 @@
 
 Fred Frers · Dacryon Press
 
-This page is for readers of the book. If you find a mistake (an error of fact, a missing source, a plant under the wrong name, anything that should be put right in a later printing), tell us in either of two ways:
-
-- **Write** to dacryonpress@googlegroups.com
-- **[Open an issue](https://github.com/dacryonpress/frankincense/issues/new)** here, if you have a GitHub account
-
-Corrections that go into a later printing are acknowledged by name, unless you would rather they were not.
+Found a mistake in the book? [Open an issue](https://github.com/dacryonpress/frankincense/issues/new) here, or write to us through the form at [dacryonpress.com](https://dacryonpress.com/#contact). Corrections go into the next printing, with your name if you like.
 
 ## Corrections so far
 
